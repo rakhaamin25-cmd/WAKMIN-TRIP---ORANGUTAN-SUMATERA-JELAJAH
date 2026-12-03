@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="blSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#285A43"/>
+      <stop offset="55%" stop-color="#4A7E62"/>
+      <stop offset="100%" stop-color="#E8EFE9"/>
+    </linearGradient>
+    <linearGradient id="blRiver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#173D30"/>
+      <stop offset="50%" stop-color="#2E6B53"/>
+      <stop offset="100%" stop-color="#173D30"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#blSky)"/>
+  <circle cx="620" cy="240" r="140" fill="#F3EBDD" opacity="0.45"/>
+  <!-- Jungle riverbanks -->
+  <path d="M0 320 Q280 260 520 380 L520 900 L0 900 Z" fill="#173D30"/>
+  <path d="M1200 280 Q920 250 700 410 L700 900 L1200 900 Z" fill="#1E4B3A"/>
+  <!-- Bohorok Emerald River -->
+  <path d="M510 380 Q610 390 710 410 L960 900 L260 900 Z" fill="url(#blRiver)"/>
+  <path d="M470 590 Q600 570 740 605" stroke="#E8EFE9" stroke-width="5" opacity="0.4" stroke-linecap="round"/>
+  <path d="M400 720 Q610 695 820 735" stroke="#D6B77B" stroke-width="4" opacity="0.35" stroke-linecap="round"/>
+  <!-- Suspension bridge silhouette -->
+  <path d="M360 390 Q600 445 840 385" stroke="#B77845" stroke-width="5" fill="none"/>
+  <path d="M360 365 Q600 420 840 360" stroke="#D6B77B" stroke-width="2.5" fill="none"/>
+  <!-- Mossy boulders -->
+  <ellipse cx="380" cy="760" rx="85" ry="44" fill="#303A35"/>
+  <ellipse cx="835" cy="740" rx="75" ry="38" fill="#303A35"/>
+  <!-- Palms & tropical leaves -->
+  <g fill="#285A43">
+    <ellipse cx="150" cy="190" rx="130" ry="35" transform="rotate(24 150 190)"/>
+    <ellipse cx="1050" cy="170" rx="140" ry="38" transform="rotate(-22 1050 170)"/>
+  </g>
+</svg>

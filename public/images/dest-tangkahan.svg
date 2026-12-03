@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="tkBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#173D30"/>
+      <stop offset="60%" stop-color="#285A43"/>
+      <stop offset="100%" stop-color="#D6B77B" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#tkBg)"/>
+  <circle cx="880" cy="210" r="120" fill="#F3EBDD" opacity="0.4"/>
+  <!-- Forest ridge -->
+  <path d="M0 440 Q300 320 600 420 T1200 360 L1200 900 L0 900 Z" fill="#1D4737"/>
+  <!-- Clear shallow stream -->
+  <path d="M0 640 Q420 580 760 660 T1200 620 L1200 900 L0 900 Z" fill="#2A6550"/>
+  <path d="M120 740 Q520 700 1060 755" stroke="#E8EFE9" stroke-width="5" opacity="0.45" stroke-linecap="round"/>
+  <path d="M220 815 Q620 785 960 825" stroke="#D6B77B" stroke-width="4" opacity="0.4" stroke-linecap="round"/>
+  <!-- Giant tropical fern silhouettes -->
+  <g fill="#123026">
+    <path d="M0 900 C60 620 180 480 340 420 C240 560 190 710 180 900 Z"/>
+    <path d="M1200 900 C1120 620 1010 470 860 400 C950 560 1010 720 1020 900 Z"/>
+  </g>
+</svg>

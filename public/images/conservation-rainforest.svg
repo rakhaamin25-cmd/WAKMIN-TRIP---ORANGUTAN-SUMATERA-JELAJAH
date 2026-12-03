@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#173D30"/>
+  <circle cx="600" cy="450" r="320" fill="#285A43"/>
+  <circle cx="600" cy="450" r="240" stroke="#D6B77B" stroke-width="2" stroke-dasharray="10 8" opacity="0.65"/>
+  <!-- Stylized giant rainforest tree & canopy -->
+  <path d="M570 760 L585 450 L615 450 L630 760 Z" fill="#B77845"/>
+  <circle cx="600" cy="340" r="160" fill="#3B7A5D" opacity="0.85"/>
+  <circle cx="480" cy="400" r="110" fill="#285A43"/>
+  <circle cx="720" cy="400" r="110" fill="#285A43"/>
+  <circle cx="600" cy="270" r="120" fill="#4E9472" opacity="0.7"/>
+  <!-- Protective leaves -->
+  <path d="M240 620 C240 480 340 420 440 480 C380 570 320 620 240 620 Z" fill="#D6B77B" opacity="0.45"/>
+  <path d="M960 620 C960 480 860 420 760 480 C820 570 880 620 960 620 Z" fill="#D6B77B" opacity="0.45"/>
+</svg>

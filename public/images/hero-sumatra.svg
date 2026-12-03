@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#173D30"/>
+      <stop offset="55%" stop-color="#285A43"/>
+      <stop offset="100%" stop-color="#3F6E54"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.68" cy="0.34" r="0.35">
+      <stop offset="0%" stop-color="#F3EBDD" stop-opacity="0.85"/>
+      <stop offset="40%" stop-color="#D6B77B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#D6B77B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8EFE9" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#E8EFE9" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#sun)"/>
+  <!-- Distant Gunung Leuser mountain ridges -->
+  <path d="M0 540 Q240 410 520 490 T1060 440 T1600 500 L1600 900 L0 900 Z" fill="#1F4A39" opacity="0.7"/>
+  <path d="M0 610 Q320 500 680 570 T1280 520 T1600 580 L1600 900 L0 900 Z" fill="#173D30" opacity="0.85"/>
+  <!-- Mist layer -->
+  <rect y="480" width="1600" height="220" fill="url(#mist)"/>
+  <!-- Foreground canopy silhouettes & giant dipterocarp branches -->
+  <path d="M0 900 L0 360 Q140 310 240 430 Q360 540 520 620 L520 900 Z" fill="#123026"/>
+  <path d="M1600 900 L1600 220 Q1380 260 1240 380 Q1110 490 980 650 L980 900 Z" fill="#102B22"/>
+  <!-- Ancient branch reaching across golden light -->
+  <path d="M1600 320 C1340 330 1120 390 880 410 C760 420 680 400 580 430" stroke="#102B22" stroke-width="26" stroke-linecap="round"/>
+  <path d="M1180 355 C1120 270 1050 220 980 180" stroke="#102B22" stroke-width="14" stroke-linecap="round"/>
+  <!-- Sumatran Orangutan silhouette perched calmly in canopy -->
+  <g transform="translate(1010,275)">
+    <ellipse cx="54" cy="70" rx="34" ry="44" fill="#B77845" opacity="0.92"/>
+    <circle cx="52" cy="24" r="21" fill="#B77845" opacity="0.92"/>
+    <ellipse cx="52" cy="28" rx="13" ry="10" fill="#D6B77B" opacity="0.65"/>
+    <path d="M30 58 C12 72 8 102 18 126" stroke="#B77845" stroke-width="14" stroke-linecap="round"/>
+    <path d="M78 52 C98 20 115 -10 122 -35" stroke="#B77845" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <!-- Tropical foliage accents -->
+  <g fill="#285A43" opacity="0.65">
+    <ellipse cx="180" cy="220" rx="120" ry="38" transform="rotate(-18 180 220)"/>
+    <ellipse cx="260" cy="260" rx="110" ry="34" transform="rotate(14 260 260)"/>
+    <ellipse cx="1380" cy="180" rx="130" ry="40" transform="rotate(22 1380 180)"/>
+    <ellipse cx="1450" cy="250" rx="115" ry="34" transform="rotate(-12 1450 250)"/>
+  </g>
+  <!-- River shimmer at bottom -->
+  <path d="M0 780 Q440 730 820 790 T1600 760 L1600 900 L0 900 Z" fill="#173D30"/>
+  <path d="M340 830 Q680 800 980 835 T1460 820" stroke="#D6B77B" stroke-width="3" opacity="0.35" stroke-linecap="round"/>
+</svg>

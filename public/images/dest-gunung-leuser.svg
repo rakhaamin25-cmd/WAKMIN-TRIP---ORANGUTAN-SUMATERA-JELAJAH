@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="glSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#173D30"/>
+      <stop offset="50%" stop-color="#2F664F"/>
+      <stop offset="100%" stop-color="#F3EBDD"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#glSky)"/>
+  <!-- Layered Leuser peaks -->
+  <path d="M0 540 L260 280 L480 450 L740 210 L990 420 L1200 310 L1200 900 L0 900 Z" fill="#1F4C3B"/>
+  <path d="M0 640 Q320 490 640 580 T1200 540 L1200 900 L0 900 Z" fill="#173D30"/>
+  <!-- Cloud veil -->
+  <ellipse cx="420" cy="480" rx="340" ry="48" fill="#F3EBDD" opacity="0.35"/>
+  <ellipse cx="860" cy="430" rx="280" ry="40" fill="#E8EFE9" opacity="0.3"/>
+  <!-- Foreground canopy domes -->
+  <circle cx="140" cy="780" r="170" fill="#123026"/>
+  <circle cx="420" cy="820" r="190" fill="#173D30"/>
+  <circle cx="760" cy="800" r="180" fill="#123026"/>
+  <circle cx="1060" cy="790" r="190" fill="#173D30"/>
+</svg>

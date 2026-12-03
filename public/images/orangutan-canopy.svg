@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#173D30"/>
+  <!-- Dappled canopy light -->
+  <circle cx="320" cy="240" r="240" fill="#285A43" opacity="0.65"/>
+  <circle cx="880" cy="300" r="260" fill="#D6B77B" opacity="0.18"/>
+  <!-- Rainforest leaves framing -->
+  <ellipse cx="180" cy="200" rx="210" ry="70" transform="rotate(-24 180 200)" fill="#285A43"/>
+  <ellipse cx="1020" cy="210" rx="220" ry="72" transform="rotate(20 1020 210)" fill="#285A43"/>
+  <ellipse cx="160" cy="700" rx="220" ry="68" transform="rotate(18 160 700)" fill="#123026"/>
+  <ellipse cx="1040" cy="710" rx="220" ry="68" transform="rotate(-16 1040 710)" fill="#123026"/>
+  <!-- Branch -->
+  <path d="M80 760 Q600 660 1120 740" stroke="#303A35" stroke-width="34" stroke-linecap="round"/>
+  <!-- Sumatran Orangutan editorial illustration -->
+  <g transform="translate(410, 200)">
+    <ellipse cx="190" cy="340" rx="145" ry="175" fill="#B77845"/>
+    <path d="M55 300 C10 360 10 470 55 530" stroke="#9B5F31" stroke-width="58" stroke-linecap="round"/>
+    <path d="M325 300 C370 360 370 470 325 530" stroke="#9B5F31" stroke-width="58" stroke-linecap="round"/>
+    <circle cx="190" cy="170" r="108" fill="#B77845"/>
+    <!-- Cheek pads -->
+    <ellipse cx="190" cy="185" rx="92" ry="80" fill="#A06335"/>
+    <!-- Face mask -->
+    <ellipse cx="190" cy="192" rx="68" ry="62" fill="#F3EBDD"/>
+    <path d="M135 162 Q165 148 190 158 Q215 148 245 162" stroke="#303A35" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <circle cx="162" cy="178" r="7.5" fill="#173D30"/>
+    <circle cx="218" cy="178" r="7.5" fill="#173D30"/>
+    <path d="M178 205 Q190 212 202 205" stroke="#303A35" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M168 224 Q190 236 212 224" stroke="#303A35" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>
